@@ -6,10 +6,10 @@
 PS2X ps2x; // Tạo đối tượng tay cầm PS2
 
 // Định nghĩa các chân kết nối Arduino với đầu thu PS2
-#define PS2_DAT  A0   // Dây DAT vào chân 8
-#define PS2_CMD  A1   // Dây CMD vào chân 7
-#define PS2_SEL  A2   // Dây SEL (ATT) vào chân 6
-#define PS2_CLK  A3   // Dây CLK vào chân 9
+#define PS2_DAT  A0   // Dây DAT vào chân A0
+#define PS2_CMD  A1   // Dây CMD vào chân A1
+#define PS2_SEL  A2   // Dây SEL (ATT) vào chân A2
+#define PS2_CLK  A3   // Dây CLK vào chân A3
 
 enum class CarState : uint8_t { //Ép kiểu dữ liệu là uint8_t để SAVE BỘ NHỚ
   STATE_STOP = 0, 
